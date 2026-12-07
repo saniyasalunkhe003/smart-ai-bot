@@ -1,16 +1,34 @@
-# React + Vite
+# Smart AI Bot
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI chatbot web application built with React.js and JavaScript, powered by the Google Gemini API. It supports chatting, image upload and image generation.
 
-Currently, two official plugins are available:
+## Live Demo
+https://smart-ai-bot-saniya.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React.js
+- JavaScript
+- Gemini API
+- React Icons
+- Vite
 
-## React Compiler
+## Features
+- Chat with an AI and get text responses
+- Upload an image along with a prompt
+- Generate images from a text prompt
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
+1. Clone the repository
+   git clone https://github.com/saniyasalunkhe003/smart-ai-bot.git
+2. Go into the folder
+   cd smart-ai-bot
+3. Install dependencies
+   npm install
+4. Create a .env file in the root folder and add your Gemini API key
+   VITE_GEMINI_API_KEY=your_api_key_here
+5. Start the development server
+   npm run dev
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+Saniya Salunkhe
+GitHub: https://github.com/saniyasalunkhe003
